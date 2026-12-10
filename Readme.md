@@ -35,8 +35,6 @@ I'm open to remote QA opportunities and to collaborating with international team
 - **Performance Testing:** Evaluating application performance, response times, and system behaviour using Grafana k6 and JMeter.
 - **Requirement Analysis:** Reviewing requirements, specifications (SRS/FRD), and UI/UX designs to identify potential issues before development.
 
-
-
 ## 🧰 Tech Stack & Tools
 
 ### 🤖 Automation & Testing
@@ -123,6 +121,16 @@ I'm open to remote QA opportunities and to collaborating with international team
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
 </p>
 
+### 👨🏻‍💻 Software Methodologies
+<p align="left">
+  <img src="https://img.shields.io/badge/Waterfall-00599C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Agile-2496ED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Scrum-6DB33F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Kanban-0079BF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Extreme%20Programming%20(XP)-512BD4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Independent%20Testing-FF9800?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Shift--Left%20Testing-8E44AD?style=flat-square"/>
+</p>
 
 ## 🧪 Testing Expertise
 
