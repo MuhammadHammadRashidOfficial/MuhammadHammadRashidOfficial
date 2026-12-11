@@ -1,7 +1,7 @@
 <h1 align="center">Muhammad Hammad Rashid</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=008000&center=true&vCenter=true&width=600&lines=Software+Quality+Assurance+Engineer;Manual+%26+Automation+Testing;API%2C+Web+%26+Mobile+Testing;ISTQB+Certified+Foundation+Level+Tester;ISTQB+Certified+FOundation+Level+Agile+Tester" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=008000&center=true&vCenter=true&width=600&lines=Software+Quality+Assurance+Engineer;Manual+%26+Automation+Testing;API%2C+Web+%26+Mobile+Testing;ISTQB+Certified+Foundation+Level+Tester;ISTQB+Certified+Foundation+Level+Agile+Tester" alt="Typing SVG" />
 </h3>
 
 <p align="center">
