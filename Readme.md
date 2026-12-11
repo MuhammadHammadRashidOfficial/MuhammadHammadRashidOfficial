@@ -1,7 +1,7 @@
 <h1 align="center">Muhammad Hammad Rashid</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=008000&center=true&vCenter=true&width=600&lines=Software+Quality+Assurance+Engineer;Manual+%26+Automation+Testing;API%2C+Web+%26+Mobile+Testing;ISTQB+Certified+Tester" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=008000&center=true&vCenter=true&width=600&lines=Software+Quality+Assurance+Engineer;Manual+%26+Automation+Testing;API%2C+Web+%26+Mobile+Testing;ISTQB+Certified+Foundation+Level+Tester;ISTQB+Certified+FOundation+Level+Agile+Tester" alt="Typing SVG" />
 </h3>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 I'm a Software Quality Assurance Engineer with 3+ years of experience in ensuring the quality and reliability of web applications, mobile apps, and APIs.
 
-I work across manual and automation testing, with hands-on experience in test planning, test execution, API validation, and automation frameworks. I hold a Bachelor's degree in Computer Science and am ISTQB Foundation Level certified.
+I work across manual and automation testing, with hands-on experience in test planning, test execution, API validation, and automation frameworks. I hold a Bachelor's degree in Computer Science and a 2 times ISTQB Certified.
 
 I'm always interested in exploring better testing practices, improving automation, and collaborating with teams to deliver reliable software products.
 
@@ -182,6 +182,7 @@ I'm open to remote QA opportunities and to collaborating with international team
 
 - **B.S. in Computer Science**, National University of Computer and Emerging Sciences
 - **ISTQB Certified Tester, Foundation Level**
+- **ISTQB Certified Tester, Foundation Level Agile Tester**
 
 ## ✍️ Writing & Mentoring
 
