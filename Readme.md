@@ -173,11 +173,6 @@ I'm open to remote QA opportunities and to collaborating with international team
 - Peer & Informal Code Reviews
 - Static Code Analysis
 
-## 🔄 Ways of Working
-
-- **Agile:** Scrum and Kanban
-- **SDLC models:** Waterfall, V-Model, Agile
-
 ## 🎓 Education & Certification
 
 - **B.S. in Computer Science**, National University of Computer and Emerging Sciences
