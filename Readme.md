@@ -18,9 +18,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Quality Assurance Engineer with 3+ years of experience in ensuring the quality and reliability of web applications, mobile apps, and APIs.
+I'm a Software Quality Assurance Engineer with 3+ years of industry experience, holding a Bachelor's degree in Computer Science and a 2 times ISTQB Certified.
 
-I work across manual and automation testing, with hands-on experience in test planning, test execution, API validation, and automation frameworks. I hold a Bachelor's degree in Computer Science and a 2 times ISTQB Certified.
+I work across manual and automation testing, with hands-on experience in test planning, test execution, manual testing, and automation frameworks ensuring the quality and reliability of web applications, mobile apps, and APIs.
 
 I'm always interested in exploring better testing practices, improving automation, and collaborating with teams to deliver reliable software products.
 
