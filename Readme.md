@@ -60,6 +60,7 @@ I'm open to remote QA opportunities and to collaborating with international team
 <p align="left">
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Proxyman-6C63FF?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swagger-3776AB?style=flat-square&logoColor=white"/>
 </p>
 
 ### ⚡ Performance Testing
