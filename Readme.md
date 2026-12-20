@@ -40,7 +40,7 @@ I'm open to remote QA opportunities and to collaborating with international team
 ### 🤖 Automation & Testing
 <p align="left">
   <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Playwright-D22128?style=flat-square&logo=playwright&logoColor=white"/>
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white"/>
   <img src="https://img.shields.io/badge/Appium-EE376D?style=flat-square&logo=appium&logoColor=white"/>
 </p>
@@ -103,7 +103,7 @@ I'm open to remote QA opportunities and to collaborating with international team
   <img src="https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white"/>
   <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white"/>
   <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Allure%20TestOps-FF6B35?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Allure%20TestOps-86BC25?style=flat-square&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tuskr-4479A1?style=flat-square&logoColor=white"/>
 </p>
 
