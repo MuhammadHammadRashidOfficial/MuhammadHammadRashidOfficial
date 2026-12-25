@@ -174,6 +174,10 @@ I'm open to remote QA opportunities and to collaborating with international team
 - Peer & Informal Code Reviews
 - Static Code Analysis
 
+## 🔄 Ways of Working
+
+- **SDLC models:** Agile (Scrum, Kanban, XP), Waterfall, V-Model, Prototype Model
+
 ## 🎓 Education & Certification
 
 - **B.S. in Computer Science**, National University of Computer and Emerging Sciences
@@ -186,10 +190,10 @@ I'm open to remote QA opportunities and to collaborating with international team
 
 ## 📂 Repositories
 
+- [Campus Craft 3D](https://github.com/MuhammadHammadRashidOfficial/Campus-Craft-3D)
 - [QA-RoadMap](https://github.com/MuhammadHammadRashidOfficial/QA-RoadMap)
 - [Google Maps API Project](https://github.com/MuhammadHammadRashidOfficial/Maps-Google-Api-Project)
 - [Fertilize-Ai](https://github.com/MuhammadHammadRashidOfficial/Fertilize-Ai)
-- [Husky](https://github.com/MuhammadHammadRashidOfficial/Husky)
 
 ## 📬 Get in Touch
 
