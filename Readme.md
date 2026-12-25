@@ -176,8 +176,7 @@ I'm open to remote QA opportunities and to collaborating with international team
 
 ## 🔄 Ways of Working
 
-- **Agile:** Scrum and Kanban
-- **SDLC models:** Waterfall, V-Model, Agile
+- **SDLC models:** Agile (Scrum, Kanban, XP), Waterfall, V-Model, Prototype Model
 
 ## 🎓 Education & Certification
 
@@ -191,10 +190,10 @@ I'm open to remote QA opportunities and to collaborating with international team
 
 ## 📂 Repositories
 
+- [Campus Craft 3D](https://github.com/MuhammadHammadRashidOfficial/Campus-Craft-3D)
 - [QA-RoadMap](https://github.com/MuhammadHammadRashidOfficial/QA-RoadMap)
 - [Google Maps API Project](https://github.com/MuhammadHammadRashidOfficial/Maps-Google-Api-Project)
 - [Fertilize-Ai](https://github.com/MuhammadHammadRashidOfficial/Fertilize-Ai)
-- [Husky](https://github.com/MuhammadHammadRashidOfficial/Husky)
 
 ## 📬 Get in Touch
 
